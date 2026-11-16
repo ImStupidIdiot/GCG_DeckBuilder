@@ -1,11 +1,22 @@
-Welcome to the GCG Deck Builder! There's lots of placeholders right now but it should be fully functional. Anemo Symbol in top left currently toggles between character and action cards. Click anywhere to close this window. 
+# GCG Deck Builder
 
-Note that this does not currently work on Mobile. On Desktop, I'd recommend zooming out until you can see the entire scrollbox. 
+A deck-building tool for Genshin Impact's Genius Invokation TCG.
 
-DM me on Discord (@StupidIdiot#9003) if you'd like to contribute a translation, art to replace a placeholder, or find any bugs/typos. 
+**Website:** https://genshincards.com
 
-I'm also live sometimes at twitch.tv/robotwizhs. I'll definitely be streaming some TC content for Genius Invocation TCG up until and through the 3.3 patch. 
+## Features
 
-Huge thanks to Honey Hunter (https://genshin.honeyhunterworld.com/) for a lot of info and basically every single polished sprite you see on this page. 
+- Browse and search character and action cards.
+- Build decks and import/export in-game deck codes.
+- Generate deck images for sharing and tournament submissions.
+- View alternate card artwork.
 
-Todo list: replacing placeholders, finishing translations for summons/creations, mobile display, exporting deck codes, very basic simulation of the game, deck tier list after doing some TC work
+## About
+
+Originally developed in 2022, the site was used for deck submissions and graphics in community tournaments across multiple regions.
+
+Built with React and JavaScript and hosted on GitHub Pages.
+
+## AI Usage
+
+The original application was developed without generative AI. In 2026, Claude Code was used to assist with migrating card images from an unavailable external host to local assets. The changes were reviewed and asset mappings were validated.
