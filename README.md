@@ -13,10 +13,29 @@ A deck-building tool for Genshin Impact's Genius Invokation TCG.
 
 ## About
 
-Originally developed in 2022, the site was used for deck submissions and graphics in community tournaments across multiple regions.
+Originally developed in November 2022, before the official release of Genius Invokation TCG, the website was created to help players explore cards, experiment with decks, and share decklists outside of the game.
 
 Built with React and JavaScript and hosted on GitHub Pages.
 
+## Community Adoption
+
+The website was used for over a year by the competitive Genius Invokation TCG community for tournament deck submissions, decklist sharing, and broadcast graphics.
+
+- Used in weekly community tournaments across North America, Europe, and Asia.
+- Used by tournament organizers to collect and publish competitive decklists.
+- Used by community content creators and streamers.
+
+Examples of tournament usage:
+- [GITCG Tournament Registration and Deck Submission Rules](https://www.reddit.com/r/GeniusInvokationTCG/comments/11l9iym/)
+- [GITCG Weekly Tournament Results and Decklists](https://www.reddit.com/r/GeniusInvokationTCG/comments/109zxhw/)
+
+## Press Coverage and Community References
+
+- [PCGamesN — Genshin Impact TCG card catalogue and deck builder lets you get ahead](https://www.pcgamesn.com/genshin-impact/tcg-catalogue-deck-builder) (November 2022)
+- [PCGamesN — Genshin Impact 3.3 maintenance times and Scaramouche details](https://www.pcgamesn.com/genshin-impact/3-3-maintenance-times-scaramouche-details)
+- [TenTen — Rating EVERY Genshin TCG Card (23:46)](https://www.youtube.com/watch?v=jp4kFl81Ppw&t=1426s) (December 2022)
+- [KeqingMains TCG Guides](https://cards.keqingmains.com/)
+
 ## AI Usage
 
-The original application was developed without generative AI. In 2026, Claude Code was used to assist with migrating card images from an unavailable external host to local assets. The changes were reviewed and asset mappings were validated.
+In 2026, AI tools were used to assist with updating the card database, restoring image assets after an external hosting outage, and cleaning up the existing codebase. The vast majority of the original code and design was developed without AI assistance.
