@@ -23,7 +23,7 @@ Built with React and JavaScript and hosted on GitHub Pages.
 - Client-side React application with shared deck state managed in a parent component.
 - Deck construction with card quantity limits and deck validity checks.
 - Custom deck serialization format using URL fragments, allowing users to share decks without a backend.
-- Support for the official in-game deck code format, reverse-engineered in collaboration with community members using binary interleaving, byte offsets, and Base64 encoding.
+- Encoding and decoding of official in-game deck codes using 12-bit card identifiers, byte offsets, and Base64 conversion.
 
 ## Community Adoption
 
