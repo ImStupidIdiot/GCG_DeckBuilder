@@ -8,14 +8,22 @@ A deck-building tool for Genshin Impact's Genius Invokation TCG.
 
 - Browse and search character and action cards.
 - Build decks and import/export in-game deck codes.
-- Generate deck images for sharing and tournament submissions.
-- View alternate card artwork.
+- Share decks through generated URLs.
+- Render visual decklists for sharing and tournament submissions.
+- View detailed card information, high-resolution artwork, and related effects.
 
 ## About
 
 Originally developed in November 2022, before the official release of Genius Invokation TCG, the website was created to help players explore cards, experiment with decks, and share decklists outside of the game.
 
 Built with React and JavaScript and hosted on GitHub Pages.
+
+## Technical Overview
+
+- Client-side React application with shared deck state managed in a parent component.
+- Deck construction with card quantity limits and deck validity checks.
+- Custom deck serialization format using URL fragments, allowing users to share decks without a backend.
+- Support for the official in-game deck code format, reverse-engineered in collaboration with community members using binary interleaving, byte offsets, and Base64 encoding.
 
 ## Community Adoption
 
@@ -38,4 +46,4 @@ Examples of tournament usage:
 
 ## AI Usage
 
-In 2026, AI tools were used to assist with updating the card database, restoring image assets after an external hosting outage, and cleaning up the existing codebase. The vast majority of the original code and design was developed without AI assistance.
+In 2026, AI tools were used to assist with updating the card database, restoring image assets after an external hosting outage, cleaning up the existing codebase, and improving official deck code generation by incorporating a word filter. The vast majority of the original code and design was developed without AI assistance.
